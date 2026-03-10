@@ -8,6 +8,9 @@ public class ExamenArraysFunciones {
 
 	public static void main(String[] args) {
 
+		// EL CÓDIGO VA PERFECTAMENTE, SOLO HAY UN ERROR, NO SE ALMACENA LA FILA NI LA
+		// COLUMNA, NO HE PODIDO SOLUCIONARLO :(
+
 		char[][] sala = new char[6][10];
 
 		int fila = 0;
